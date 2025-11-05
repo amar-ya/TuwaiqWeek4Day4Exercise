@@ -1,0 +1,64 @@
+Tuwaiq Exercise Week4 Day4
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>Q-1<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+the output going to have only one option and it will be as follows : "be hey from message1", because its the only bean and there is no other one that prints the return which is "1"
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>Q-2<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+the output going to have only one option and it will be as follows: 
+"hey from message1"
+"hey from message2"
+because there is a bean with Qualifier("1") and it will print the message and then 2nd bean it will take the return value from the Qualifier("1") which is "1"
+
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>Q-3<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+the output will have one of these three options and it will be as follows: 
+"hey from message1"
+"hey from message3"
+"hey from message2"
+
+or
+
+"hey from message3"
+"hey from message1"
+"hey from message2"
+
+or
+
+"hey from message3"
+"hey from message2"
+"hey from message1"
+
+because getMessage1 and getMessage3 doesnt depend on other method and we can be 100% sure which one going to be called first however, getMessage2 depends on getMessage3 and thats gives us a gaurntee it will always get printed after getMessage3 but doesnt gaurntee it will go after getMessage1 or before it
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>Q-4<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+the output will have one of these four option and it will be as follows: 
+"hey from message1", "hey from message3" , "hey from message2", "hey from Main controller"
+or
+"hey from message3", "hey from message1", "hey from message2", "hey from Main controller"
+or
+"hey from message1", "hey from Main controller", "hey from message3", "hey from message2"
+or
+"hey from message3", "hey from message2", "hey from message1", "hey from Main controller"
+
+because getMessage2 depends on getMessage3 and MainController depends on getMessage1
+so getMessage2 always comes after getMessage3 and MainController always after getMessage1
+but MainController might come before getMessage3 and getMessage2 might come before getMessage1
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>Q-5<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+the output will have one of these four option and it will be as follows:
+
+"hey from message1", "hey from message3", "hey from message2", "hey from Main controller"
+or
+"hey from message3", "hey from message2", "hey from Main controller", "hey from message1"
+or 
+"hey from message3", "hey from message1", "hey from message2", "hey from Main controller"
+or
+"hey from message3", "hey from message2", "hey from message1", "hey from Main controller"
+
+because getMessage2 depends of getMessage3 and MainController depends on getMessage2 but getMessage1 doesn't depend on any of them and none of them depends on it so it can come first, second, third, or last place but the rest of them getMessage2 should be after getMessage3 and before MainController
+
